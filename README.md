@@ -1,2 +1,3 @@
-# Week-2-Version-Control-Git-NECS1305
-Version Control (Git)
+นายคุณานนต์ คุ้มปอง (Kunanon Kumpong)
+เล่นเกม
+Computer Networking,Wireless Networking (Cisco WLC),IoT / Embedded Systems,Python Programming,AI & Machine Learning,Web Development (Laravel + Vue.js)
